@@ -1,7 +1,7 @@
 {
-  "name": "MindMatrix",
-  "short_name": "MindMatrix",
-  "description": "Free hand-drawn mind maps, Eisenhower matrix and focus timer.",
+  "name": "Mind Map",
+  "short_name": "Mind Map",
+  "description": "Free hand-drawn mind maps you can paint, plus Matrix and Focus.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -9,7 +9,17 @@
   "background_color": "#fbf8f1",
   "theme_color": "#fbf8f1",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
   ]
 }
