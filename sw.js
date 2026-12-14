@@ -1,5 +1,5 @@
 // Mind Map offline support: keeps the app and its fonts on the device.
-const APP = 'mindmap-app-v2', FONTS = 'mindmap-fonts-v1';
+const APP = 'mindmap-app-v3', FONTS = 'mindmap-fonts-v1';
 const CORE = ['./', 'index.html', 'manifest.json', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'icon-32.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(APP).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
